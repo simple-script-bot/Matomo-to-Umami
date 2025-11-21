@@ -1,5 +1,8 @@
 # Matomo to Umami Migration Tool
 
+[![Run Script](https://simple-script.com/api/badge/matomo-to-umami)](https://simple-script.com/app/matomo-to-umami)
+
+
 A Python script that migrates analytics data from Matomo to Umami by generating SQL statements for direct database
 import.
 
